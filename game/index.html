@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪人迷宫 Snow Maze</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 id="title">⛄ 雪人迷宫</h1>
+<div class="sub" id="subtitle">帮小雪人找到圣诞树出口 · 收集雪花加分 · 越快越好</div>
+<div class="bar" id="hud">
+  <span class="pill">关卡 <b id="lv">1</b></span>
+  <span class="pill">⏱ <b id="tm">0.0</b> 秒</span>
+  <span class="pill">步数 <b id="st">0</b></span>
+  <span class="pill">❄ 雪花 <b id="fl">0/0</b></span>
+  <button id="restart">重开本关</button>
+  <button id="sound" class="ghost">🔊 音效开</button>
+</div>
+<div class="wrap">
+  <canvas id="game" width="560" height="560"></canvas>
+  <div class="side">
+    <canvas id="mini" width="170" height="170"></canvas>
+    <div class="tip" id="howto">小地图会随着你走过的地方慢慢亮起来。<br>
+    操作：方向键 / WASD，或用鼠标点雪人旁边的格子，或点下面按钮。</div>
+    <div class="pad" id="pad">
+      <button class="blank" aria-hidden="true"></button><button data-d="up">↑</button><button class="blank" aria-hidden="true"></button>
+      <button data-d="left">←</button><button data-d="down">↓</button><button data-d="right">→</button>
+    </div>
+  </div>
+</div>
+<div id="msg"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

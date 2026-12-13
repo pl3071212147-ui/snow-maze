@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  background:linear-gradient(160deg,#0b1e3a,#123a6b 55%,#0e2a4d);color:#fff;min-height:100vh;
+  display:flex;flex-direction:column;align-items:center;padding:16px}
+h1{margin:4px 0 2px;font-size:28px;letter-spacing:2px}
+.sub{opacity:.85;margin-bottom:12px;font-size:14px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:12px}
+.pill{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  border-radius:999px;padding:6px 14px;font-size:14px}
+button{background:#e63946;color:#fff;border:0;border-radius:999px;padding:8px 18px;
+  font-size:14px;cursor:pointer}
+button.ghost{background:rgba(255,255,255,.16)}
+.wrap{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;justify-content:center}
+canvas#game{background:#eaf4ff;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.45);
+  max-width:92vw;height:auto;cursor:pointer}
+.side{display:flex;flex-direction:column;gap:10px;align-items:center}
+#mini{background:rgba(255,255,255,.1);border-radius:10px}
+.tip{font-size:13px;opacity:.85;max-width:230px;line-height:1.6}
+#msg{font-size:18px;min-height:26px;margin:10px 0 2px;color:#ffe08a;font-weight:600}
+.pad{display:grid;grid-template-columns:repeat(3,54px);gap:6px;margin-top:10px}
+.pad button{height:48px;font-size:20px;background:rgba(255,255,255,.18);border-radius:12px}
+.pad .blank{background:transparent;pointer-events:none}
